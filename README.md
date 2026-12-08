@@ -41,6 +41,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0125-valid-palindrome](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -108,6 +109,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0141-linked-list-cycle](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
