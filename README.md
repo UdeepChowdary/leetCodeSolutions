@@ -59,6 +59,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0053-maximum-subarray](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0682-baseball-game) |
@@ -119,6 +120,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | ------- |
 | [0169-majority-element](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0274-h-index) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
 |  |
@@ -197,4 +199,8 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1219-path-with-maximum-gold](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1219-path-with-maximum-gold) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
