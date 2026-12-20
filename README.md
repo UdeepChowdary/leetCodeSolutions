@@ -49,6 +49,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [1108-defanging-an-ip-address](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1678-goal-parser-interpretation](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1678-goal-parser-interpretation) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Array
 |  |
 | ------- |
@@ -115,6 +116,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0438-find-all-anagrams-in-a-string](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0771-jewels-and-stones) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Sorting
 |  |
 | ------- |
