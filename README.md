@@ -48,6 +48,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0771-jewels-and-stones](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1332-remove-palindromic-subsequences](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1332-remove-palindromic-subsequences) |
 | [1678-goal-parser-interpretation](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1678-goal-parser-interpretation) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Array
@@ -87,6 +88,7 @@ solved in Java while practicing Data Structures and Algorithms.
 | [0283-move-zeroes](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/0876-middle-of-the-linked-list) |
+| [1332-remove-palindromic-subsequences](https://github.com/UdeepChowdary/leetCodeSolutions/tree/master/1332-remove-palindromic-subsequences) |
 ## Greedy
 |  |
 | ------- |
